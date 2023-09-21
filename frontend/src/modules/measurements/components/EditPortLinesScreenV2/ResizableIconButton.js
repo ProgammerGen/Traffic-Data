@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import IconButton from '@material-ui/core/IconButton';
 import React from 'react';
