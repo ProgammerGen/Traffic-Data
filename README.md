@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # myTD2 #
 
 ### What is this repository for? ###
