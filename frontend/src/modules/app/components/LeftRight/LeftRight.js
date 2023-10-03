@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 
 import React, { Component, Fragment } from 'react';
