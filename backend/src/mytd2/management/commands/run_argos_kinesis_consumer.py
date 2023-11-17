@@ -1,4 +1,3 @@
-# Development commit 0
 # -*- coding: utf-8 -*-
 """
 python manage.py run_argos_kinesis_consumer
