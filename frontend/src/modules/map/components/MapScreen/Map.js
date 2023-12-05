@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import React, { memo, useEffect, useRef } from 'react';
 import ReactDOMServer from 'react-dom/server';
