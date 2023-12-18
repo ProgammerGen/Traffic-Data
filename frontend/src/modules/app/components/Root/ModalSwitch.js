@@ -1,3 +1,4 @@
+// Development commit 0
 //@flow
 import { jwtDecode } from 'jwt-decode';
 import { ROLE_DISTRIBUTOR } from 'lib/constants';
