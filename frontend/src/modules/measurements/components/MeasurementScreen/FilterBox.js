@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import React, { memo } from 'react';
 import { T } from 'lib/lioness';
