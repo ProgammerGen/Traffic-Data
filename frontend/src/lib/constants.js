@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import type { Direction, VehicleClass, VehicleGroup } from 'modules/measurements/typedefs';
 

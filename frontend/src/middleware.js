@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import getDecodedToken from 'lib/token';
 import type { IStorageService, JwtToken, Action } from 'typedefs';
