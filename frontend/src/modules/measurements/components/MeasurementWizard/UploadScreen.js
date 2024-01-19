@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import React, { useCallback } from 'react';
 import './styles.css';
