@@ -1,4 +1,3 @@
-# Development commit 0
 
 class CameraParams:
     width = 0

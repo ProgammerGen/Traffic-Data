@@ -1,4 +1,3 @@
-# Development commit 0
 import math
 import cv2
 import numpy as np

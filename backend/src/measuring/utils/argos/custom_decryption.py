@@ -1,4 +1,3 @@
-# Development commit 0
 import json
 
 from measuring.models import MeasuringInstrument

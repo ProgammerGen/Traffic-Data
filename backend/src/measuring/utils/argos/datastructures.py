@@ -1,4 +1,3 @@
-# Development commit 0
 from pydantic.dataclasses import dataclass
 from typing import List, Tuple
 
