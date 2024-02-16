@@ -1,4 +1,3 @@
-# Development commit 0
 import typing
 
 import datetime

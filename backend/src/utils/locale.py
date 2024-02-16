@@ -1,4 +1,3 @@
-# Development commit 0
 import datetime
 
 from django.utils.formats import date_format
