@@ -1,4 +1,3 @@
-# Development commit 0
 class RecordProcessorException(Exception):
     """Base application level exception for the record processor"""
 
