@@ -1,4 +1,3 @@
-# Development commit 0
 from django.core.management.base import BaseCommand
 
 from utils.oidc.models import OidcProvider

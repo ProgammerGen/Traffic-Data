@@ -1,4 +1,3 @@
-# Development commit 0
 from authlib.integrations.requests_client import OAuth2Session
 from django.core.management.base import BaseCommand, CommandError
 

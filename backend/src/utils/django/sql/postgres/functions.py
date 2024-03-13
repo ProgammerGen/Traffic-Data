@@ -1,4 +1,3 @@
-# Development commit 0
 # -*- coding: utf-8 -*-
 from django.db.models import Expression, F, Func, IntegerField
 
