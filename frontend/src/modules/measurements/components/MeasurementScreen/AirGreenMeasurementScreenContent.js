@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import React, { useCallback, useRef, useState } from 'react';
 import { Header, Segment, Sticky } from 'semantic-ui-react';
