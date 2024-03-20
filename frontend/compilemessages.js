@@ -1,4 +1,3 @@
-// Development commit 0
 const compileMessages = async () => {
   const fs = require('fs');
   const path = require('path');
