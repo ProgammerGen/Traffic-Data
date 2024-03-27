@@ -1,4 +1,3 @@
-# Development commit 0
 import random
 import string
 import sys
