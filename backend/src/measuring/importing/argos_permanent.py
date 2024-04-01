@@ -1,4 +1,3 @@
-# Development commit 0
 import base64
 import datetime
 import enum
