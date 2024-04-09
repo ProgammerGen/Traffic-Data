@@ -1,4 +1,3 @@
-// Development commit 0
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { getNextHour, setDateToHours, utcToDate } from 'i18n/util';
 import HighchartsReact from 'highcharts-react-official';
