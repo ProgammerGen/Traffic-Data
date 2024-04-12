@@ -1,3 +1,4 @@
+# Development commit 0
 from django.core.management.base import BaseCommand, CommandError
 from utils.oidc.models import OidcProvider
 import getpass
