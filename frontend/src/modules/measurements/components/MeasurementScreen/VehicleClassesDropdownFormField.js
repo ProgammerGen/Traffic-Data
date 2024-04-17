@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import React from 'react';
 import { VEHICLE_CLASSES, VEHICLE_CLASSES_COLORS, VEHICLE_CLASSES_READABLE } from 'lib/constants';

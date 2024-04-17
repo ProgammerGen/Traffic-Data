@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import FilterService from './filterService';
 const { describe, it, expect } = global;
