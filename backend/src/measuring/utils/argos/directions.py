@@ -1,4 +1,3 @@
-# Development commit 0
 import typing
 
 from measuring.utils.datastructures import MeasuringObjectMultiDirection
